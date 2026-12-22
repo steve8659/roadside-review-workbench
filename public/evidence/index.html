@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evaluation and data sources | Roadside Review</title>
+  <link rel="stylesheet" href="/workbench.css">
+  <script type="module" src="/evidence/report.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to report</a>
+  <header class="masthead"><div class="masthead-inner">
+    <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"></span>Roadside Review</a>
+    <nav aria-label="Main"><a href="/">Case queue</a></nav>
+  </div></header>
+  <main id="main" class="wrap report">
+    <p class="notice">Portfolio demonstration with fictional cases. Not affiliated with FMCSA.</p>
+    <h1>Evaluation and source data</h1>
+    <p>Review how the flags were tested, where the record fields came from, and which browser checks passed.</p>
+
+    <section class="surface" aria-labelledby="benchmark-title">
+      <h2 id="benchmark-title">Anomaly flag evaluation</h2>
+      <p>The same rules used in the workbench ran against 600 labeled synthetic records. The test includes late but valid transmissions and errors a reviewer can verify only against source evidence.</p>
+      <div class="table-scroll"><table><thead><tr><th scope="col">Measure</th><th scope="col">Result</th></tr></thead><tbody id="benchmark-summary"></tbody></table></div>
+      <p id="benchmark-note" class="subtle">Loading measured rates…</p>
+      <details><summary>Results by scenario</summary>
+        <div class="table-scroll"><table><thead><tr><th scope="col">Scenario</th><th scope="col">Records</th><th scope="col">Known errors</th><th scope="col">Flagged</th></tr></thead><tbody id="benchmark-families"></tbody></table></div>
+      </details>
+      <p class="report-links"><a href="/evidence/benchmark.json">Raw benchmark output</a></p>
+    </section>
+
+    <section class="surface" aria-labelledby="sources-title">
+      <h2 id="sources-title">Public FMCSA datasets</h2>
+      <p>The source profiler projects selected fields and saves aggregate counts. The challenge queue uses made-up reports, carrier aliases and evidence.</p>
+      <ul id="sources"></ul>
+      <p class="subtle" id="profile-note">Loading the source profile…</p>
+      <div class="report-links">
+        <a href="/evidence/source-profile.json">Download the aggregate profile</a>
+        <a href="https://www.fmcsa.dot.gov/newsroom/fmcsa-announces-all-50-states-have-implemented-reformed-dataqs-review-process-enhancing">FMCSA DataQs implementation bulletin</a>
+        <a href="https://www.federalregister.gov/d/2026-07429">Federal Register notice and timing rules</a>
+      </div>
+    </section>
+
+    <section class="surface" aria-labelledby="access-title">
+      <h2 id="access-title">Accessibility test report</h2>
+      <p>Tested with keyboard navigation, Chromium’s accessibility tree and axe-core checks for applicable WCAG 2.2 A and AA rules.</p>
+      <div class="table-scroll"><table><thead><tr><th scope="col">Page state</th><th scope="col">Automated violations</th></tr></thead><tbody id="accessibility-results"></tbody></table></div>
+      <ul id="keyboard"></ul>
+      <p class="subtle" id="accessibility-note">Loading browser verification…</p>
+      <a href="/evidence/accessibility.json">Raw accessibility test results</a>
+    </section>
+  </main>
+</body>
+</html>

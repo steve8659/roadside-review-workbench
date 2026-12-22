@@ -1,0 +1,46 @@
+{
+  "chromium": "158.0.8127.2",
+  "axe": [
+    {
+      "state": "Desktop case preview",
+      "pages": 1,
+      "passes": 28,
+      "violations": []
+    },
+    {
+      "state": "Desktop review with evidence expanded",
+      "pages": 1,
+      "passes": 29,
+      "violations": []
+    },
+    {
+      "state": "Narrow screen case preview",
+      "pages": 1,
+      "passes": 28,
+      "violations": []
+    },
+    {
+      "state": "Evaluation and source data",
+      "pages": 1,
+      "passes": 23,
+      "violations": []
+    }
+  ],
+  "keyboard": [
+    "Skip link",
+    "Started with Enter",
+    "Expanded evidence with Enter",
+    "Selected disposition and citation with Space",
+    "Entered rationale and submitted with Enter",
+    "Completed the three-role review"
+  ],
+  "accessibleNames": [
+    "Case queue",
+    "Evidence reviewed",
+    "Decision rationale",
+    "Audit log"
+  ],
+  "persistedAfterReload": true,
+  "independentBrowserSession": true,
+  "narrowViewportPixels": 390
+}

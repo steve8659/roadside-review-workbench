@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "seed": 20261222,
+  "records": 600,
+  "counts": {
+    "tp": 115,
+    "fp": 50,
+    "tn": 400,
+    "fn": 35
+  },
+  "families": [
+    {
+      "name": "Routine inspection",
+      "records": 220,
+      "knownErrors": 0,
+      "flagged": 0
+    },
+    {
+      "name": "Multiple vehicles, distinct units",
+      "records": 180,
+      "knownErrors": 0,
+      "flagged": 0
+    },
+    {
+      "name": "Valid delayed transmission",
+      "records": 50,
+      "knownErrors": 0,
+      "flagged": 50
+    },
+    {
+      "name": "Transposed event date",
+      "records": 30,
+      "knownErrors": 30,
+      "flagged": 30
+    },
+    {
+      "name": "Duplicated out-of-service count",
+      "records": 30,
+      "knownErrors": 30,
+      "flagged": 30
+    },
+    {
+      "name": "Inflated crash casualty count",
+      "records": 25,
+      "knownErrors": 25,
+      "flagged": 25
+    },
+    {
+      "name": "Conflicting copy for the same vehicle",
+      "records": 30,
+      "knownErrors": 30,
+      "flagged": 30
+    },
+    {
+      "name": "Wrong carrier visible only in signed evidence",
+      "records": 20,
+      "knownErrors": 20,
+      "flagged": 0
+    },
+    {
+      "name": "Wrong tow-away value visible only in signed evidence",
+      "records": 15,
+      "knownErrors": 15,
+      "flagged": 0
+    }
+  ],
+  "rates": {
+    "falsePositive": 11.11,
+    "falseNegative": 23.33,
+    "precision": 69.7,
+    "recall": 76.67
+  }
+}

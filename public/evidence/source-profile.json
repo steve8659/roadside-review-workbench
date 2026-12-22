@@ -1,0 +1,66 @@
+{
+  "method": "First 500 rows ordered by Socrata row ID. Descriptive profiles of a convenience sample.",
+  "retrievedAt": "2026-12-22T16:23:42+00:00",
+  "sources": [
+    {
+      "datasetId": "rbkj-cgst",
+      "sampleRows": 500,
+      "selectedFields": [
+        "insp_level_id",
+        "oos_total"
+      ],
+      "sourceUpdated": "2026-12-13",
+      "summary": {
+        "inspectionLevel": {
+          "1": 118,
+          "2": 151,
+          "3": 223,
+          "5": 8
+        },
+        "withOutOfServiceViolations": 86
+      },
+      "title": "SMS Input \u2013 Inspection",
+      "url": "https://data.transportation.gov/d/rbkj-cgst"
+    },
+    {
+      "datasetId": "4wxs-vbns",
+      "sampleRows": 500,
+      "selectedFields": [
+        "injuries",
+        "fatalities",
+        "tow_away"
+      ],
+      "sourceUpdated": "2026-12-13",
+      "summary": {
+        "towAwayValue": {
+          "false": 19,
+          "true": 481
+        },
+        "withReportedFatalities": 23,
+        "withReportedInjuries": 189
+      },
+      "title": "SMS Input \u2013 Crash",
+      "url": "https://data.transportation.gov/d/4wxs-vbns"
+    },
+    {
+      "datasetId": "az4n-8mr2",
+      "sampleRows": 500,
+      "selectedFields": [
+        "status_code",
+        "carrier_operation",
+        "power_units"
+      ],
+      "sourceUpdated": "2026-12-22",
+      "summary": {
+        "powerUnitCountPositive": 295,
+        "powerUnitCountPresent": 500,
+        "registrationStatus": {
+          "A": 58,
+          "I": 442
+        }
+      },
+      "title": "Company Census File",
+      "url": "https://data.transportation.gov/d/az4n-8mr2"
+    }
+  ]
+}
