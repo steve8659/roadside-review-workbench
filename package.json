@@ -1,0 +1,23 @@
+{
+  "name": "roadside-review-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tools/check-browser.mjs",
+    "evaluate": "node tools/evaluate.mjs",
+    "build": "npm test && node tools/evaluate.mjs --check"
+  },
+  "dependencies": {
+    "@vercel/blob": "3.0.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.66.1"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+.env
+.env.*
+*.sqlite*
+test-results/
+playwright-report/
+.terraform/
+*.tfstate*
