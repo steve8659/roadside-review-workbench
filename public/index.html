@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roadside Review Workbench</title>
+  <meta name="description" content="Review fictional roadside inspection and crash challenges in an independent three-stage workflow.">
+  <link rel="stylesheet" href="/workbench.css">
+  <script type="module" src="/workbench.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to workbench</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"></span>Roadside Review</a>
+      <nav aria-label="Main"><a href="/evidence/">Testing and data sources</a></nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <p class="notice">Portfolio demonstration with fictional cases. Not affiliated with FMCSA.</p>
+    <div class="overview">
+      <div>
+        <h1>Inspection and crash reviews</h1>
+        <p>Compare records with source evidence and document each review decision.</p>
+      </div>
+      <div class="workspace-control">
+        <button id="start" class="primary">Start demo workspace</button>
+        <div id="persona" hidden>
+          <label for="role">Demo role</label>
+          <select id="role"></select>
+        </div>
+      </div>
+    </div>
+    <p class="status-line" id="status" role="status" aria-live="polite">Loading cases…</p>
+    <div class="metrics" id="metrics" aria-label="Queue overview"></div>
+    <div class="layout">
+      <section class="queue surface" aria-labelledby="queue-title">
+        <div class="queue-heading">
+          <h2 id="queue-title">Case queue</h2>
+          <label for="filter">Filter by review stage</label>
+          <select id="filter">
+            <option value="all">All cases</option>
+            <option value="initial">Initial review</option>
+            <option value="reconsideration">Reconsideration</option>
+            <option value="final">Final review</option>
+            <option value="closed">Closed</option>
+          </select>
+        </div>
+        <ol id="cases" class="case-list"></ol>
+      </section>
+      <section id="detail" class="detail surface" aria-label="Case detail"></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>Fictional carrier names and evidence. Use fictional text in the demo.</p>
+    <a href="/evidence/">Evaluation, accessibility and methodology</a>
+  </footer>
+</body>
+</html>
